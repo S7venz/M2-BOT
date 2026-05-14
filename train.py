@@ -22,14 +22,14 @@ RUN_NAME = "metin_v1"
 
 
 def count_dataset():
-    img_train = list((ROOT / "dataset/images/train").glob("*"))
-    img_val = list((ROOT / "dataset/images/val").glob("*"))
-    lbl_train = list((ROOT / "dataset/labels/train").glob("*.txt"))
-    lbl_val = list((ROOT / "dataset/labels/val").glob("*.txt"))
+    img_train = list((ROOT / "dataset/train/images").glob("*"))
+    img_val = list((ROOT / "dataset/valid/images").glob("*"))
+    lbl_train = list((ROOT / "dataset/train/labels").glob("*.txt"))
+    lbl_val = list((ROOT / "dataset/valid/labels").glob("*.txt"))
     print(f"  train: {len(img_train)} images / {len(lbl_train)} labels")
     print(f"  val  : {len(img_val)} images / {len(lbl_val)} labels")
     if not img_train or not img_val:
-        raise RuntimeError("Dataset vide. Remplis dataset/images/{train,val} d'abord.")
+        raise RuntimeError("Dataset vide. Extrais d'abord le ZIP Roboflow dans dataset/.")
 
 
 def main():
