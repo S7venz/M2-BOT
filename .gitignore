@@ -1,0 +1,30 @@
+# Datasets (host on Drive instead of git)
+dataset/images/
+dataset/labels/
+*.zip
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+models/
+runs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini

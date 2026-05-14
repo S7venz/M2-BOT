@@ -1,0 +1,6 @@
+path: D:/Desktop/M2-BOT/dataset
+train: images/train
+val: images/val
+
+names:
+  0: metin
